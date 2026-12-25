@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/Amariless/atelier-mobile-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Amariless/atelier-mobile-releases?label=version&color=d9822b" alt="Latest version"></a>
+  <a href="https://github.com/Amariless/atelier-mobile-releases/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Amariless/apps/stats/atelier-mobile-releases.json" alt="Installer downloads"></a>
   <img src="https://img.shields.io/badge/license-MIT-3d444d" alt="MIT license">
   <img src="https://img.shields.io/badge/Android-7.0+-3d444d" alt="Android 7.0 or newer">
 </p>
