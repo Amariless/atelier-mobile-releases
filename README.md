@@ -57,7 +57,16 @@ The interface is in English and Spanish. It follows your phone's language, and y
 | | Scene generator | Ideas for 3D scenes that mix a setting, a state and an atmosphere. |
 
 <details>
-<summary><b>What's new in 1.0.0</b></summary>
+<summary><b>What's new in 1.0</b></summary>
+
+**1.0.1**
+
+- Nothing is left half written with a full phone or if Android closes the app while it saves.
+- Quick ideas recovers what you were writing if Android closes the app.
+- Updates finish on slow connections.
+- Sharing to Atelier tells you when something could not be saved, and renaming a song no longer replaces another one.
+
+**1.0.0**
 
 - The app is now in English too, including the Pomodoro alert and the scene generator.
 - If Android closes the app while you scan a document, the pages you already captured are recovered.
